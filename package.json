@@ -1,0 +1,18 @@
+{
+  "name": "newtaipei-noise-control-system-v24-gsheet-sync",
+  "version": "24.0.0",
+  "description": "New Taipei noise vehicle LINE bot with law center, NIEA P211.82B, and daily updated news with timestamps",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "xlsx": "^0.18.5"
+  }
+}
